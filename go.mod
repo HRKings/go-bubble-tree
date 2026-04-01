@@ -1,4 +1,4 @@
-module charm.land/bubbletree
+module github.com/HRKings/go-bubble-tree
 
 go 1.25.0
 
