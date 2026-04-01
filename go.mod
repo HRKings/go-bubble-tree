@@ -1,4 +1,4 @@
-module charm.land/bubbles/v2
+module charm.land/bubbletree
 
 go 1.25.0
 
